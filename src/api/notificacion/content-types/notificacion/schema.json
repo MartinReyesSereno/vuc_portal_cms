@@ -1,0 +1,50 @@
+﻿{
+  "kind": "collectionType",
+  "collectionName": "vuc_estrados",
+  "info": {
+    "singularName": "notificacion",
+    "pluralName": "notificacions",
+    "displayName": "Notificacion",
+    "description": "Notificaciones de estrado desde PostgreSQL"
+  },
+  "options": {
+    "draftAndPublish": false,
+    "timestamps": ["fechaCreacion", "fechaActualizacion"]
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "string",
+      "required": true,
+      "columnName": "titulo"
+    },
+    "descripcion": {
+      "type": "text",
+      "columnName": "descripcion"
+    },
+    "numeroExpediente": {
+      "type": "string",
+      "required": true,
+      "columnName": "numeroexpediente"
+    },
+    "fechaPublicacion": {
+      "type": "datetime",
+      "required": true,
+      "columnName": "fechapublicacion"
+    },
+    "archivo": {
+  "type": "string",
+  "columnName": "archivo"
+},
+    "activo": {
+      "type": "boolean",
+      "default": true,
+      "columnName": "activo"
+    },
+    "visto": {
+      "type": "boolean",
+      "default": false,
+      "columnName": "visto"
+    }
+  }
+}

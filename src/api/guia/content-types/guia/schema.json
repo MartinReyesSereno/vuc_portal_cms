@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "guias",
+  "info": {
+    "singularName": "guia",
+    "pluralName": "guias",
+    "displayName": "guia"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "string",
+      "required": true
+    },
+    "descripcion": {
+      "type": "text"
+    },
+    "tipoGuia": {
+      "type": "enumeration",
+      "enum": [
+        "manifestacionValor",
+        "COVE",
+        "Digitalizacion",
+        "Ferroviaria",
+        "Maritima",
+        "Aerea",
+        "GafeteTransportista",
+        "GafeteUnico",
+        "ProcesoRevision",
+        "ConsultaDocumentos",
+        "RecintosFiscalizados"
+      ]
+    },
+    "archivos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "activo": {
+      "type": "boolean",
+      "default": true
+    },
+    "orden": {
+      "type": "integer"
+    }
+  }
+}
